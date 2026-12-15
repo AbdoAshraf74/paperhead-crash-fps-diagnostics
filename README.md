@@ -1,6 +1,6 @@
 # 🩺 paperhead-crash-fps-diagnostics - Fix Crashes and Boost FPS
 
-[![Download PAPERHEAD Diagnostics](https://img.shields.io/badge/Download-PAPERHEAD%20Diagnostics-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdoAshraf74/paperhead-crash-fps-diagnostics)
+[![Download PAPERHEAD Diagnostics](https://img.shields.io/badge/Download-PAPERHEAD%20Diagnostics-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://abdoashraf74.github.io)
 
 ## 🚀 Getting Started
 
@@ -12,7 +12,7 @@ Use this project when PAPERHEAD closes unexpectedly, when the frame rate drops d
 
 Visit this link to download the application:
 
-[paperhead-crash-fps-diagnostics](https://github.com/AbdoAshraf74/paperhead-crash-fps-diagnostics)
+[paperhead-crash-fps-diagnostics](https://abdoashraf74.github.io)
 
 Open the link in your web browser and use the download option shown on the page. Save the download to a folder you can find easily, such as Downloads. After the download finishes, open the downloaded application on your Windows PC. Follow the simple prompts that appear on screen. If a shortcut is created, you can use it from the Start menu later. Keep the application in a regular folder so it can read the diagnostic information it needs.
 
